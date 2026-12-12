@@ -19,6 +19,7 @@ Building practical tools, autonomous QA workflows, and lightweight business syst
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[QA-Swarm](https://github.com/franshesco79/QA-Swarm)** | Closed-loop visual QA & self-healing engine bridging multimodal vision, Playwright MCP, chaos testing, and OASIS SARIF v2.1.0 CI/CD gates. | `Python` · `Playwright` · `Streamlit` · `Pydantic` |
+| **[sqlite-safe-backup](https://github.com/franshesco79/sqlite-safe-backup)** | Zero-dependency hot SQLite backup CLI & Python library with `PRAGMA integrity_check`, gzip/zip compression, and retention rotation. | `Python` · `SQLite` · `CLI` |
 | **[menu-digital-restaurant](https://github.com/franshesco79/menu-digital-restaurant)** | Mobile-first interactive restaurant menu with category filtering, real-time cart, and automated WhatsApp order checkout. | `JavaScript` · `HTML5` · `CSS3` |
 | **[jarvis](https://github.com/franshesco79/jarvis)** | Telegram AI virtual assistant powered by Gemini supporting both text conversations and voice-note understanding. | `Python` · `python-telegram-bot` · `Google GenAI` |
 
